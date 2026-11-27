@@ -1,1 +1,51 @@
-/*  your css code here. If applicable */
+body {
+  background-color: #f6f6f6;
+}
+
+.block-heading h2 {
+  color: #3b99e0;
+}
+
+.block-heading p {
+  max-width: 450px;
+}
+
+.product-title {
+  color: #3b99e0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.product-specs {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.quantity-input {
+  width: 75px;
+}
+
+.price {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.summary {
+  border-top: 2px solid #5ea4f3;
+  background-color: #f7fbff;
+  padding: 30px;
+}
+
+.summary h3 {
+  font-weight: 400;
+}
+
+.summary-item {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.summary .btn {
+  padding: 10px 0;
+  font-size: 1.05rem;
+}
